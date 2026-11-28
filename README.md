@@ -2,9 +2,9 @@
 
 **Live demo:** https://bardachtech.github.io/small-calculators/ runs every function below in your browser, with the test inputs. Change a number and the result updates.
 
-Ten pure functions behind the free calculators on tools.bardach-technologies.com: mortgage payment and the 28/36
+The 11 pure functions behind free calculators on tools.bardach-technologies.com: mortgage payment and the 28/36
 rule, late-invoice interest, a drone ND filter from the 180-degree shutter rule, a tip pool split, client lifetime value,
-a commission split, freelance rates, a recruiting funnel, membership churn and agency utilization.
+a commission split, freelance rates, a recruiting funnel, membership churn, agency utilization and restaurant prime cost.
 
 Each file exports one function that takes an object of numbers and returns an object of results (or `null` when an
 input is out of range). No dependencies, no build step, no network, no storage.
@@ -21,6 +21,7 @@ input is out of range). No dependencies, no build step, no network, no storage.
 | `recruitingFunnel` | Recruiting funnel: candidates to source per hire | [`src/recruiting-funnel.js`](src/recruiting-funnel.js) | [try it](https://tools.bardach-technologies.com/tool/recruiting-funnel-calculator?utm_source=github) |
 | `churnRevenue` | Membership churn and monthly revenue | [`src/churn-revenue.js`](src/churn-revenue.js) | [try it](https://tools.bardach-technologies.com/tool/membership-churn-revenue-calculator?utm_source=github) |
 | `utilization` | Agency utilization rate and revenue gap | [`src/utilization.js`](src/utilization.js) | [try it](https://tools.bardach-technologies.com/tool/agency-utilization-rate-calculator?utm_source=github) |
+| `primeCost` | Restaurant prime cost (food, beverage and labor) | [`src/prime-cost.js`](src/prime-cost.js) | [try it](https://tools.bardach-technologies.com/tool/restaurant-prime-cost-calculator?utm_source=github) |
 
 ```js
 import { ndFilter } from "./src/nd-filter.js";
