@@ -179,5 +179,25 @@
    "budget": 52700.0,
    "over": 2300.0
   }
+ },
+ "labor-cost": {
+  "fn": "laborCost",
+  "input": {
+   "sales": 28000,
+   "wages": 6400,
+   "salaries": 2000,
+   "burden": 12,
+   "target": 30,
+   "hours": 400
+  },
+  "expect": {
+   "total_pay": 8400,
+   "burden": 1008.0,
+   "total_labor": 9408.0,
+   "labor_pct": 33.6,
+   "budget": 8400.0,
+   "over": 1008.0,
+   "splh": 70.0
+  }
  }
 }
