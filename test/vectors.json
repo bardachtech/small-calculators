@@ -159,5 +159,25 @@
    "gap_hours": 80.0,
    "gap_revenue": 9600.0
   }
+ },
+ "prime-cost": {
+  "fn": "primeCost",
+  "input": {
+   "sales": 85000,
+   "food": 24650,
+   "bev": 4350,
+   "labor": 26000,
+   "target": 62
+  },
+  "expect": {
+   "cogs": 29000,
+   "prime": 55000,
+   "prime_pct": 64.70588235294117,
+   "cogs_pct": 34.11764705882353,
+   "labor_pct": 30.58823529411765,
+   "left": 30000,
+   "budget": 52700.0,
+   "over": 2300.0
+  }
  }
 }
